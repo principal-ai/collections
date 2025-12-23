@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "memberships": [
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/cline",
       "addedAt": 1702400000000,
       "metadata": {
@@ -13,7 +13,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/codex",
       "addedAt": 1702400000000,
       "metadata": {
@@ -24,7 +24,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/opencode",
       "addedAt": 1702400000000,
       "metadata": {
@@ -35,7 +35,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/OpenHands",
       "addedAt": 1702400000000,
       "metadata": {
@@ -46,7 +46,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/gemini-cli",
       "addedAt": 1702400000000,
       "metadata": {
@@ -57,7 +57,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/grok-cli",
       "addedAt": 1702400000000,
       "metadata": {
@@ -68,7 +68,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/humanlayer",
       "addedAt": 1702400000000,
       "metadata": {
@@ -79,7 +79,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-coding-agents",
+      "collectionId": "ws-ai-coding-agents",
       "repositoryId": "principal-forks/agentic-flow",
       "addedAt": 1702400000000,
       "metadata": {
@@ -90,7 +90,7 @@
       }
     },
     {
-      "workspaceId": "ws-agent-orchestration",
+      "collectionId": "ws-agent-orchestration",
       "repositoryId": "principal-forks/claude-flow",
       "addedAt": 1702400000000,
       "metadata": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "workspaceId": "ws-agent-orchestration",
+      "collectionId": "ws-agent-orchestration",
       "repositoryId": "principal-forks/crewAI",
       "addedAt": 1702400000000,
       "metadata": {
@@ -112,7 +112,7 @@
       }
     },
     {
-      "workspaceId": "ws-agent-orchestration",
+      "collectionId": "ws-agent-orchestration",
       "repositoryId": "principal-forks/langchain",
       "addedAt": 1702400000000,
       "metadata": {
@@ -123,7 +123,7 @@
       }
     },
     {
-      "workspaceId": "ws-agent-orchestration",
+      "collectionId": "ws-agent-orchestration",
       "repositoryId": "principal-forks/AutoGPT",
       "addedAt": 1702400000000,
       "metadata": {
@@ -134,7 +134,7 @@
       }
     },
     {
-      "workspaceId": "ws-agent-orchestration",
+      "collectionId": "ws-agent-orchestration",
       "repositoryId": "principal-forks/agent-ops",
       "addedAt": 1702400000000,
       "metadata": {
@@ -145,7 +145,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-infrastructure",
+      "collectionId": "ws-ai-infrastructure",
       "repositoryId": "principal-forks/ollama",
       "addedAt": 1702400000000,
       "metadata": {
@@ -156,7 +156,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-infrastructure",
+      "collectionId": "ws-ai-infrastructure",
       "repositoryId": "principal-forks/llama.cpp",
       "addedAt": 1702400000000,
       "metadata": {
@@ -167,7 +167,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-infrastructure",
+      "collectionId": "ws-ai-infrastructure",
       "repositoryId": "principal-forks/transformers",
       "addedAt": 1702400000000,
       "metadata": {
@@ -178,7 +178,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-infrastructure",
+      "collectionId": "ws-ai-infrastructure",
       "repositoryId": "principal-forks/onyx",
       "addedAt": 1702400000000,
       "metadata": {
@@ -189,7 +189,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/zed",
       "addedAt": 1702400000000,
       "metadata": {
@@ -200,7 +200,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/ghostty",
       "addedAt": 1702400000000,
       "metadata": {
@@ -211,7 +211,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/sentry",
       "addedAt": 1702400000000,
       "metadata": {
@@ -222,7 +222,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/sourcebot",
       "addedAt": 1702400000000,
       "metadata": {
@@ -233,7 +233,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/terraform",
       "addedAt": 1702400000000,
       "metadata": {
@@ -244,7 +244,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/better-auth",
       "addedAt": 1702400000000,
       "metadata": {
@@ -255,7 +255,7 @@
       }
     },
     {
-      "workspaceId": "ws-developer-tools",
+      "collectionId": "ws-developer-tools",
       "repositoryId": "principal-forks/supabase",
       "addedAt": 1702400000000,
       "metadata": {
@@ -266,7 +266,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/beads",
       "addedAt": 1702400000000,
       "metadata": {
@@ -277,7 +277,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/Fabric",
       "addedAt": 1702400000000,
       "metadata": {
@@ -288,7 +288,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/Backlog.md",
       "addedAt": 1702400000000,
       "metadata": {
@@ -299,7 +299,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/pdf-library",
       "addedAt": 1702400000000,
       "metadata": {
@@ -310,7 +310,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/claude-telegram-mirror",
       "addedAt": 1702400000000,
       "metadata": {
@@ -321,7 +321,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/dexter",
       "addedAt": 1702400000000,
       "metadata": {
@@ -332,7 +332,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/next-ai-draw-io",
       "addedAt": 1702400000000,
       "metadata": {
@@ -343,7 +343,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/omnara",
       "addedAt": 1702400000000,
       "metadata": {
@@ -354,7 +354,7 @@
       }
     },
     {
-      "workspaceId": "ws-ai-utilities",
+      "collectionId": "ws-ai-utilities",
       "repositoryId": "principal-forks/epicenter",
       "addedAt": 1702400000000,
       "metadata": {
@@ -365,7 +365,7 @@
       }
     },
     {
-      "workspaceId": "ws-creative-business",
+      "collectionId": "ws-creative-business",
       "repositoryId": "principal-forks/tldraw",
       "addedAt": 1702400000000,
       "metadata": {
@@ -376,7 +376,7 @@
       }
     },
     {
-      "workspaceId": "ws-creative-business",
+      "collectionId": "ws-creative-business",
       "repositoryId": "principal-forks/orca-engine",
       "addedAt": 1702400000000,
       "metadata": {
@@ -387,7 +387,7 @@
       }
     },
     {
-      "workspaceId": "ws-creative-business",
+      "collectionId": "ws-creative-business",
       "repositoryId": "principal-forks/midday",
       "addedAt": 1702400000000,
       "metadata": {
@@ -398,7 +398,7 @@
       }
     },
     {
-      "workspaceId": "ws-creative-business",
+      "collectionId": "ws-creative-business",
       "repositoryId": "principal-forks/polar",
       "addedAt": 1702400000000,
       "metadata": {
@@ -409,7 +409,7 @@
       }
     },
     {
-      "workspaceId": "ws-creative-business",
+      "collectionId": "ws-creative-business",
       "repositoryId": "principal-forks/Zero",
       "addedAt": 1702400000000,
       "metadata": {

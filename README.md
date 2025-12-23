@@ -2,40 +2,35 @@
 
 Curated repository collections for Principal AI.
 
-This repository serves as a storage backend for curated collections displayed on the Principal AI website. It uses the same workspace schema as the Alexandria Core Library, enabling the same UI components to work with both user workspaces and curated collections.
+This repository serves as a storage backend for curated collections displayed on the Principal AI website. It uses the Collection schema from `@principal-ai/alexandria-collections`.
 
 ## Structure
 
-- `workspaces.json` - Collection definitions (name, description, theme, icon)
-- `workspace-memberships.json` - Repository assignments to collections
+- `collections.json` - Collection definitions (name, description, theme, icon)
+- `collection-memberships.json` - Repository assignments to collections
 
 ## Collections
 
 | Collection | Description |
 |------------|-------------|
-| Featured AI Tools | Open source AI and ML projects worth exploring |
-| Developer Productivity | Tools that boost your development workflow |
-| React Ecosystem | Essential libraries for React development |
-| Rust Projects | High-performance Rust tools and libraries |
+| AI Coding Agents | Tools that code with and for you |
+| Agent Orchestration | Frameworks for building multi-agent systems |
+| AI Infrastructure | Core ML and LLM tools |
+| Developer Tools | Productivity and infrastructure tools |
+| AI Utilities | Helpful AI-powered tools and integrations |
+| Creative & Business | Apps for creativity and business |
 
-## Usage
+## Schema
+
+Collections use types from `@principal-ai/alexandria-collections`:
 
 ```typescript
-import {
-  GitHubFileSystemAdapter,
-  WorkspaceManager,
-} from '@principal-ai/alexandria-core-library/github';
-
-const adapter = new GitHubFileSystemAdapter({
-  owner: 'principal-ai',
-  repo: 'curated-collections',
-  branch: 'main',
-});
-
-await adapter.preloadDirectory('/');
-
-const workspaces = new WorkspaceManager('/', adapter);
-const collections = await workspaces.getWorkspaces();
+import type {
+  Collection,
+  CollectionMembership,
+  CollectionsData,
+  CollectionMembershipsData
+} from '@principal-ai/alexandria-collections';
 ```
 
 ## Contributing
